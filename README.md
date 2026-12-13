@@ -6,6 +6,13 @@ Contas é uma app para iPhone que junta as faturas da casa (luz, água, telecomu
 
 🔗 **[Página da app →](https://edgarclerigo.github.io/contas/)**
 
+<p>
+  <img src="assets/screens/01-Inicio.png" width="180" alt="Ecrã inicial da Contas">
+  <img src="assets/screens/02-Conta.png" width="180" alt="Uma conta, com a comparação">
+  <img src="assets/screens/03-Pagar.png" width="180" alt="Ecrã de pagamento">
+  <img src="assets/screens/04-Analise.png" width="180" alt="Análise de gastos">
+</p>
+
 ## O que faz
 
 - **Importa a fatura** a partir do Mail, do Ficheiros ou do menu de partilha, ou digitaliza-a com a câmara. A entidade, a referência, o valor e as datas são lidos no próprio iPhone.
