@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade · Contas</title>
+<meta name="description" content="Como a app Contas trata os seus dados: sem conta, sem servidor próprio, faturas lidas no iPhone e guardadas no seu iCloud.">
+<meta name="theme-color" content="#0a7a5a">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="">
+        Contas
+      </a>
+      <a class="btn btn-primary" href="index.html">← Voltar</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+  <div class="wrap">
+    <article class="doc">
+      <div class="eyebrow">Legal</div>
+      <h1>Política de privacidade</h1>
+      <p class="updated">Última atualização: 13 de dezembro de 2026</p>
+
+      <p>Contas é uma app para iPhone que guarda as faturas da casa e ajuda a pagá-las a tempo. Esta página explica que dados a app usa, onde ficam e o que é enviado para fora do seu aparelho.</p>
+
+      <div class="callout">
+        <p><strong>Em resumo:</strong> não há conta nem servidor da Contas. As suas contas, faturas, empresas e valores ficam no seu iPhone e na sua conta iCloud, e o programador não tem acesso a eles. As faturas são lidas no próprio iPhone. A app só envia estatísticas de utilização anónimas e relatórios de erros, através do Firebase da Google, sem valores, nomes, referências nem faturas.</p>
+      </div>
+
+      <h2>Sem conta, sem servidor próprio</h2>
+      <p>A app não pede registo, email nem palavra-passe. A Contas não tem servidor para onde enviar as suas contas: tudo o que introduz fica guardado no aparelho e, se tiver o iCloud ativo, na sua conta iCloud.</p>
+
+      <h2>O que fica guardado, e onde</h2>
+      <ul>
+        <li><strong>No seu iPhone:</strong> os espaços (por exemplo "Casa" ou "Empresa"), as empresas, as contas (valor, datas, entidade e referência Multibanco ou IBAN, estado de pagamento, notas) e as faturas em PDF ou imagem.</li>
+        <li><strong>No seu iCloud:</strong> se tiver o iCloud ativo, a app guarda estes dados na sua base de dados privada do iCloud (CloudKit), para os ver nos seus outros aparelhos. Esta base de dados pertence à sua conta Apple: só o leitor lhe tem acesso, e o programador não. A Apple trata estes dados segundo a <a href="https://www.apple.com/legal/privacy/pt/">política de privacidade da Apple</a>.</li>
+        <li><strong>Widget e extensão de partilha:</strong> o widget e a opção "Contas" do menu de partilha trocam dados com a app através de uma pasta partilhada no próprio iPhone. Nada passa pela internet.</li>
+      </ul>
+
+      <h2>Partilha de espaços</h2>
+      <p>Se partilhar um espaço com outras pessoas, elas passam a ver as contas e as faturas desse espaço, e o nome que tiver no iCloud aparece como quem pagou cada conta. A partilha é feita pelo iCloud, entre contas Apple. Pode deixar de partilhar a qualquer momento, e quem foi convidado pode sair do espaço.</p>
+
+      <h2>Leitura das faturas</h2>
+      <p>Quando importa uma fatura, a app lê o texto e os códigos QR com as ferramentas da Apple que correm no aparelho (PDFKit, Vision e, quando disponível, Apple Intelligence no aparelho). As faturas e as fotografias nunca são enviadas para fora do iPhone para serem lidas.</p>
+
+      <h2>Pagamentos</h2>
+      <p>A Contas não faz pagamentos nem se liga ao seu banco. Para pagar, copia a entidade, a referência e o valor e abre a app do seu banco, onde cola os dados. A app verifica que apps de bancos estão instaladas para mostrar só essas, e essa informação não sai do iPhone. O que copia fica apenas neste aparelho (não passa para outros aparelhos pela área de transferência universal) e é apagado da área de transferência ao fim de dez minutos.</p>
+
+      <h2>Estatísticas de utilização e relatórios de erros</h2>
+      <p>Para perceber que funções são usadas e corrigir falhas, as versões da App Store e do TestFlight usam dois serviços da Google:</p>
+      <ul>
+        <li><strong>Google Analytics for Firebase:</strong> regista que ecrãs são abertos e que ações são feitas, por exemplo "conta marcada como paga", "fatura importada" ou "exportação feita", com detalhes genéricos como o tipo de ficheiro, a categoria da conta (luz, água…) ou a app de banco que foi aberta.</li>
+        <li><strong>Firebase Crashlytics:</strong> quando a app falha, envia um relatório técnico com o ponto do código onde falhou, o modelo do aparelho e a versão do iOS.</li>
+      </ul>
+      <p>Estes dados <strong>nunca incluem</strong> valores, nomes de empresas ou de espaços, referências, IBAN, NIF, datas das contas, notas, textos de pesquisa nem faturas. Não estão ligados à sua identidade e usam um identificador da instalação da app, não o identificador de publicidade (a recolha deste está desligada). Os dados são tratados pela Google segundo a <a href="https://firebase.google.com/support/privacy">informação de privacidade do Firebase</a>.</p>
+
+      <h2>Sem publicidade nem rastreio</h2>
+      <p>A app não mostra publicidade, não vende dados e não partilha dados com terceiros para rastreio entre apps ou sites. Por isso não pede autorização de rastreio.</p>
+
+      <h2>Permissões</h2>
+      <ul>
+        <li><strong>Câmara:</strong> só para digitalizar faturas. As imagens ficam no iPhone.</li>
+        <li><strong>Fotografias e Ficheiros:</strong> usa o seletor do iOS, que só dá à app o ficheiro que escolher.</li>
+        <li><strong>Notificações:</strong> os lembretes são notificações locais, criadas no iPhone.</li>
+        <li><strong>Face ID:</strong> o rosto é verificado pelo iOS. A app só recebe a resposta "sim" ou "não", nunca os seus dados biométricos.</li>
+      </ul>
+
+      <h2>Apagar os seus dados</h2>
+      <p>Pode apagar contas e espaços dentro da app. Ao remover a app, os dados no iPhone são apagados. Os dados no iCloud podem ser apagados em Definições › [o seu nome] › iCloud › Gerir armazenamento › Contas. Como as estatísticas e os relatórios de erros não estão ligados à sua identidade, não é possível associá-los a si.</p>
+
+      <h2>Crianças</h2>
+      <p>A app destina-se a gerir as contas de uma casa ou de um negócio e não é dirigida a crianças.</p>
+
+      <h2>Alterações a esta política</h2>
+      <p>Se esta política mudar, a nova versão é publicada nesta página, com a data de atualização revista. O histórico de alterações fica visível no <a href="https://github.com/edgarclerigo/contas/commits/main/privacy.html">repositório público</a>.</p>
+
+      <h2>Contacto</h2>
+      <p>Para questões sobre esta política ou sobre a app, abra um pedido em <a href="https://github.com/edgarclerigo/contas/issues">GitHub Issues</a>. Os pedidos são públicos: não inclua dados pessoais, valores, referências nem faturas.</p>
+
+      <div class="callout">
+        <p>Esta página foi redigida com ajuda de IA a partir da forma como a app está realmente construída. Não substitui aconselhamento jurídico. Para qualquer esclarecimento, contacte o programador através do <a href="https://github.com/edgarclerigo/contas/issues">GitHub Issues</a>.</p>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Contas. Sem ligação ao Multibanco, à SIBS nem às empresas e bancos referidos.</div>
+    <div class="foot-links">
+      <a href="support.html">Suporte</a>
+      <a href="privacy.html">Privacidade</a>
+      <a href="https://github.com/edgarclerigo/contas">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

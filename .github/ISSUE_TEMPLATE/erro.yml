@@ -1,0 +1,65 @@
+name: Reportar um erro
+description: Algo não funciona como devia, ou uma fatura foi mal lida.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a melhorar a Contas.
+        **Este pedido é público.** Não inclua valores, referências, IBAN, NIF, nomes nem faturas reais. Se anexar capturas de ecrã, tape esses dados.
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu?
+      description: O que esperava que acontecesse, e o que aconteceu.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para repetir
+      placeholder: |
+        1. Abrir…
+        2. Tocar em…
+        3. …
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Onde?
+      options:
+        - Importar ou ler uma fatura
+        - Pagar (copiar, abrir o banco, código QR)
+        - Lembretes
+        - Partilha de espaços e iCloud
+        - Análise e gráficos
+        - Exportação
+        - Histórico e pesquisa
+        - Widget
+        - Face ID
+        - Outro
+    validations:
+      required: true
+  - type: input
+    id: company
+    attributes:
+      label: Empresa da fatura (se for um erro de leitura)
+      placeholder: "Ex.: EDP, MEO, Águas do Porto"
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Versão da app
+      description: Aparece no TestFlight, ou na App Store em Atualizações.
+      placeholder: "Ex.: 1.0 (4)"
+    validations:
+      required: false
+  - type: input
+    id: ios
+    attributes:
+      label: Modelo do iPhone e versão do iOS
+      placeholder: "Ex.: iPhone 16, iOS 26.2"
+    validations:
+      required: false

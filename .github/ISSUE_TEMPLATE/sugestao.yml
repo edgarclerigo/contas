@@ -1,0 +1,21 @@
+name: Sugerir uma funcionalidade
+description: Uma ideia para tornar a app mais útil.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Veja primeiro se já existe uma sugestão igual nos [issues abertos](https://github.com/edgarclerigo/contas/issues). Se existir, junte-lhe um 👍.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Que problema resolve?
+      description: O que quer fazer e hoje não consegue, ou custa a fazer.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Como imagina que funcionaria?
+    validations:
+      required: false

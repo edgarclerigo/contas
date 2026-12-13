@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Perguntas frequentes
+    url: https://edgarclerigo.github.io/contas/support.html
+    about: Veja se a resposta já está aqui antes de abrir um pedido.
+  - name: Política de privacidade
+    url: https://edgarclerigo.github.io/contas/privacy.html
+    about: Que dados a app usa e onde ficam.
